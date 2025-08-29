@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: url(Images/photo-1643503640904-75c1a2093570.avif) no-repeat center/cover;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+    }
+
+    .card {
+      width: 250px;
+      height: 350px;  
+      border: 1px solid #000;
+      border-radius: 10px;
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+    }
+
+    .card img {
+      width: 50px;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      font-size: 20px;
+      margin: 10px 0;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .twitter .btn {
+      background: black;
+    }
+
+    .instagram {
+      background: #e1306c;
+      color: white;
+      border: none;
+    }
+    .instagram p {
+    color: white;
+    }
+
+    .instagram .btn {
+      background: white;
+      color: #e1306c;
+    }
+
+    .youtube .btn {
+      background: black;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card twitter">
+      <img src="Images/twitter.png" alt="">
+      <br><br><h2>TWITTER</h2>
+      <p>Twitter is a social networking and microblogging service where users can post short messages called "tweets" and engage with content shared by others.</p>
+      <br><br><a href="#" class="btn">READ MORE</a>
+    </div>
+
+    <div class="card instagram">
+      <img src="Images/intsta.jpg" alt="">
+      <h2>INSTAGRAM</h2>
+      <p>Instagram is a popular, free social networking app for sharing photos and videos with followers. Users can post images and short videos.</p>
+      <br><br><br><a href="#" class="btn">READ MORE</a>
+    </div>
+
+    <div class="card youtube">
+      <img src="Images/youtube.png" alt="">
+      <br><br><h2>YOUTUBE</h2>
+      <p>YouTube is a free video-sharing website and social media platform where users can upload, videos on a vast array of topics, founded in 2005 by three former PayPal employees and now owned by Google.</p>
+      <br><a href="#" class="btn">READ MORE</a>
+    </div>
+</div>
+
+</body>
+</html>
